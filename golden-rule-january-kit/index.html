@@ -1,0 +1,866 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Golden Rule Home Care &amp; Concierge Services LLC | January 2027 Owner Kit</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --navy: #3C4757;
+    --navy-deep: #2B3442;
+    --teal: #6CC1B7;
+    --teal-dark: #4A9E94;
+    --gold: #C5A46D;
+    --mist: #EEF5F4;
+    --rule: #B8DED9;
+    --bg: #F8FBFA;
+    --ink: #242C37;
+    --muted: #5A6778;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Roboto', sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  h1, h2, h3, h4, .display { font-family: 'Poppins', sans-serif; }
+  a { color: var(--teal-dark); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  .top-stripe {
+    height: 6px;
+    background: linear-gradient(90deg, var(--navy) 0%, var(--navy) 60%, var(--teal) 60%, var(--teal) 86%, var(--gold) 86%, var(--gold) 100%);
+  }
+
+  nav.sticky-nav {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: rgba(255, 255, 255, 0.96);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--rule);
+  }
+  .nav-inner {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 12px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .nav-brand {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+  .nav-brand img { height: 40px; width: auto; }
+  .nav-links {
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+  }
+  .nav-links a {
+    color: var(--navy);
+    padding: 6px 10px;
+    border-radius: 8px;
+    transition: background 0.15s ease;
+  }
+  .nav-links a:hover {
+    background: var(--mist);
+    text-decoration: none;
+  }
+
+  .container {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  header.hero {
+    background: linear-gradient(155deg, var(--navy) 0%, var(--navy-deep) 100%);
+    color: #FFFFFF;
+    padding: 52px 0 48px;
+    border-bottom: 5px solid var(--gold);
+  }
+  .hero-grid {
+    display: grid;
+    grid-template-columns: 1.35fr 1fr;
+    gap: 32px;
+    align-items: center;
+  }
+  .scope-pill {
+    display: inline-block;
+    background: rgba(108, 193, 183, 0.16);
+    border: 1px solid var(--teal);
+    color: #DFF6F3;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 6px 14px;
+    border-radius: 999px;
+    margin-bottom: 16px;
+  }
+  .hero h1 {
+    font-size: 38px;
+    line-height: 1.16;
+    font-weight: 700;
+    margin-bottom: 12px;
+  }
+  .hero p.lead {
+    font-size: 16px;
+    color: #D7E3EB;
+    max-width: 640px;
+    margin-bottom: 22px;
+  }
+  .hero-meta {
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    color: var(--gold);
+    font-weight: 500;
+  }
+
+  .downloads-box {
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(184, 222, 217, 0.28);
+    border-radius: 14px;
+    padding: 20px;
+  }
+  .downloads-box h3 {
+    font-size: 13px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--teal);
+    margin-bottom: 12px;
+  }
+  .dl-list {
+    display: grid;
+    gap: 10px;
+  }
+  .dl-btn {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #FFFFFF;
+    color: var(--navy);
+    font-family: 'Poppins', sans-serif;
+    font-size: 13.5px;
+    font-weight: 600;
+    padding: 11px 14px;
+    border-radius: 10px;
+    border-left: 4px solid var(--teal);
+    transition: transform 0.12s ease, box-shadow 0.12s ease;
+  }
+  .dl-btn.primary { border-left-color: var(--gold); }
+  .dl-btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
+    text-decoration: none;
+  }
+  .dl-btn span.tag {
+    font-size: 11px;
+    color: var(--teal-dark);
+    background: var(--mist);
+    padding: 3px 8px;
+    border-radius: 6px;
+  }
+
+  section.block {
+    padding: 52px 0 12px;
+  }
+  .sec-eyebrow {
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--teal-dark);
+    margin-bottom: 6px;
+  }
+  .sec-title {
+    font-size: 26px;
+    color: var(--navy);
+    margin-bottom: 8px;
+  }
+  .sec-lead {
+    font-size: 15px;
+    color: var(--muted);
+    max-width: 780px;
+    margin-bottom: 24px;
+  }
+
+  .card {
+    background: #FFFFFF;
+    border: 1px solid var(--rule);
+    border-radius: 14px;
+    padding: 22px;
+    box-shadow: 0 6px 20px rgba(60, 71, 87, 0.05);
+  }
+
+  .approval-grid {
+    display: grid;
+    grid-template-columns: 1.6fr 1fr;
+    gap: 24px;
+    align-items: start;
+  }
+  table.kit-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13.5px;
+  }
+  table.kit-table th {
+    background: var(--navy);
+    color: #FFFFFF;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    text-align: left;
+    padding: 10px 12px;
+  }
+  table.kit-table th:first-child { border-radius: 8px 0 0 0; }
+  table.kit-table th:last-child { border-radius: 0 8px 0 0; }
+  table.kit-table td {
+    border-bottom: 1px solid var(--rule);
+    padding: 10px 12px;
+    vertical-align: middle;
+  }
+  table.kit-table tr:nth-child(even) td { background: #F8FCFB; }
+
+  .status-group {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+  .status-btn {
+    border: 1px solid var(--rule);
+    background: #FFFFFF;
+    color: var(--muted);
+    font-family: 'Poppins', sans-serif;
+    font-size: 11.5px;
+    font-weight: 600;
+    padding: 4px 9px;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: all 0.12s ease;
+  }
+  .status-btn.active[data-val="Approve"] { background: #E3F5F2; border-color: var(--teal-dark); color: #1E5D55; }
+  .status-btn.active[data-val="Tweak"] { background: #FBF4E7; border-color: var(--gold); color: #7C5B21; }
+  .status-btn.active[data-val="Hold"] { background: #ECEFF3; border-color: var(--navy); color: var(--navy); }
+
+  .checklist-card {
+    background: var(--mist);
+    border: 1px solid var(--rule);
+    border-left: 5px solid var(--gold);
+    border-radius: 14px;
+    padding: 22px;
+  }
+  .checklist-card h3 {
+    font-size: 16px;
+    color: var(--navy);
+    margin-bottom: 12px;
+  }
+  .check-list {
+    list-style: none;
+    display: grid;
+    gap: 11px;
+  }
+  .check-list label {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    font-size: 13.8px;
+    color: var(--ink);
+    cursor: pointer;
+  }
+  .check-list input[type="checkbox"] {
+    margin-top: 3px;
+    accent-color: var(--teal-dark);
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
+  }
+
+  .posts-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+  }
+  .post-card {
+    background: #FFFFFF;
+    border: 1px solid var(--rule);
+    border-radius: 14px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 6px 20px rgba(60, 71, 87, 0.05);
+  }
+  .post-img-wrap {
+    position: relative;
+    background: var(--mist);
+    cursor: zoom-in;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+    border-bottom: 1px solid var(--rule);
+  }
+  .post-img-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.25s ease;
+  }
+  .post-img-wrap:hover img { transform: scale(1.02); }
+  .zoom-hint {
+    position: absolute;
+    right: 12px;
+    bottom: 12px;
+    background: rgba(43, 52, 66, 0.85);
+    color: #FFFFFF;
+    font-family: 'Poppins', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 5px 10px;
+    border-radius: 999px;
+  }
+  .post-content {
+    padding: 20px 22px 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex: 1;
+  }
+  .post-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--teal-dark);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+  }
+  .post-content h3 {
+    font-size: 17px;
+    color: var(--navy);
+    line-height: 1.3;
+  }
+  .post-copy {
+    font-size: 14px;
+    color: var(--ink);
+    line-height: 1.62;
+    flex: 1;
+  }
+  .post-actions {
+    display: flex;
+    gap: 10px;
+    padding-top: 10px;
+    border-top: 1px solid var(--mist);
+    flex-wrap: wrap;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12.5px;
+    font-weight: 600;
+    padding: 8px 14px;
+    border-radius: 8px;
+    border: 1px solid var(--rule);
+    background: var(--mist);
+    color: var(--navy);
+    cursor: pointer;
+    transition: background 0.12s ease;
+  }
+  .btn:hover { background: #DCECE9; text-decoration: none; }
+  .btn.navy { background: var(--navy); border-color: var(--navy); color: #FFFFFF; }
+  .btn.navy:hover { background: var(--navy-deep); }
+
+  .tpl-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+  }
+  .tpl-card {
+    background: #FFFFFF;
+    border: 1px solid var(--rule);
+    border-left: 5px solid var(--teal);
+    border-radius: 12px;
+    padding: 18px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .tpl-card.boundary {
+    border-left-color: var(--gold);
+    background: #FDFBF6;
+    grid-column: span 2;
+  }
+  .tpl-card h3 { font-size: 15.5px; color: var(--navy); margin-bottom: 4px; }
+  .tpl-card p { font-size: 14px; color: var(--ink); line-height: 1.6; }
+
+  .print-grid {
+    display: grid;
+    grid-template-columns: 1.15fr 1fr;
+    gap: 24px;
+    margin-bottom: 24px;
+  }
+  .asset-preview-card {
+    background: #FFFFFF;
+    border: 1px solid var(--rule);
+    border-radius: 14px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .asset-preview-card img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    border: 1px solid var(--rule);
+    cursor: zoom-in;
+  }
+  .scripts-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-bottom: 24px;
+  }
+
+  footer.site-foot {
+    margin-top: 64px;
+    background: var(--navy-deep);
+    color: #D7E3EB;
+    padding: 32px 0;
+    border-top: 4px solid var(--teal);
+  }
+  .foot-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+  .foot-inner img { height: 42px; width: auto; }
+  .foot-meta { font-family: 'Poppins', sans-serif; font-size: 13px; text-align: right; }
+  .foot-meta strong { display: block; color: var(--gold); font-size: 14px; }
+
+  /* Lightbox modal */
+  .lightbox {
+    position: fixed;
+    inset: 0;
+    background: rgba(20, 27, 36, 0.88);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    z-index: 100;
+  }
+  .lightbox.open { display: flex; }
+  .lightbox-inner {
+    max-width: 92vw;
+    max-height: 92vh;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+  .lightbox img {
+    max-width: 90vw;
+    max-height: 82vh;
+    border-radius: 12px;
+    box-shadow: 0 24px 60px rgba(0,0,0,0.45);
+  }
+  .lightbox-bar {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+  }
+
+  @media (max-width: 900px) {
+    .hero-grid, .approval-grid, .posts-grid, .tpl-grid, .print-grid, .scripts-grid {
+      grid-template-columns: 1fr;
+    }
+    .tpl-card.boundary { grid-column: span 1; }
+    .hero h1 { font-size: 30px; }
+  }
+</style>
+</head>
+<body>
+<div class="top-stripe"></div>
+
+<nav class="sticky-nav">
+  <div class="nav-inner">
+    <div class="nav-brand">
+      <img src="assets/GR-Balanced-Lockup-Light.png" alt="Golden Rule Home Care and Concierge Services LLC" />
+    </div>
+    <div class="nav-links">
+      <a href="#overview">Overview &amp; PDFs</a>
+      <a href="#approval">Approval &amp; Checklist</a>
+      <a href="#posts">8 Facebook Posts</a>
+      <a href="#replies">Reply Templates</a>
+      <a href="#donuts">Donut Visit Kit</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="overview">
+  <div class="container hero-grid">
+    <div>
+      <div class="scope-pill">Phase 1 Scope: Non-KDHE Services Only (Concierge, Organizing, Downsizing, Transition Support)</div>
+      <h1>January 2027 Owner Kit</h1>
+      <p class="lead">Every campaign asset for Golden Rule Home Care &amp; Concierge Services LLC in one place. Skim the eight Facebook posts, copy any caption or reply template, preview the print leave-behind and donut box sticker, and open every ready-to-print PDF below.</p>
+      <div class="hero-meta">Manhattan, KS &nbsp;|&nbsp; (785) 323-0104 &nbsp;|&nbsp; goldenrulehccs.com</div>
+    </div>
+    <div class="downloads-box">
+      <h3>Openable Campaign PDFs</h3>
+      <div class="dl-list">
+        <a class="dl-btn primary" href="assets/Golden-Rule-January-2027-Owner-Kit.pdf" target="_blank" rel="noopener">
+          <span>Complete January 2027 Owner Kit (5 Pages)</span>
+          <span class="tag">PDF</span>
+        </a>
+        <a class="dl-btn" href="assets/Golden-Rule-Q1-Leave-Behind.pdf" target="_blank" rel="noopener">
+          <span>Q1 One-Page Print Leave-Behind Flyer</span>
+          <span class="tag">PDF</span>
+        </a>
+        <a class="dl-btn" href="assets/Golden-Rule-Donut-Box-Sticker.pdf" target="_blank" rel="noopener">
+          <span>Donut Box Sticker / Card Sleeve (4 x 3 in)</span>
+          <span class="tag">PDF</span>
+        </a>
+        <a class="dl-btn" href="assets/Golden-Rule-2027-Marketing-Strategy-Pitch.pdf" target="_blank" rel="noopener">
+          <span>2027 Marketing Strategy Pitch Deck (10 Slides)</span>
+          <span class="tag">PDF</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <!-- SECTION 1 -->
+  <section class="block" id="approval">
+    <div class="sec-eyebrow">Section 1 &nbsp;|&nbsp; Owner Approval Sheet &amp; Monthly Checklist</div>
+    <h2 class="sec-title">Ready to Schedule Once Taylor Says the Word</h2>
+    <p class="sec-lead">Everything below is framed as suggestions and encouragements for Taylor to review. Click Approve, Tweak, or Hold on any row to test the review sheet (choices save in your browser).</p>
+
+    <div class="approval-grid">
+      <div class="card" style="padding: 14px;">
+        <table class="kit-table">
+          <thead>
+            <tr>
+              <th>Post</th>
+              <th>Date</th>
+              <th>Topic</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody id="approval-rows"></tbody>
+        </table>
+      </div>
+
+      <div class="checklist-card">
+        <h3>Taylor's January Owner Checklist (15 Minutes Total)</h3>
+        <ul class="check-list">
+          <li><label><input type="checkbox" data-chk="c1" /><span>Mark Approve, Tweak, or Hold on the eight January posts.</span></label></li>
+          <li><label><input type="checkbox" data-chk="c2" /><span>Confirm Squarespace contributor invite (<code>lance_rossi_consulting@outlook.com</code>) if you want us to handle site updates.</span></label></li>
+          <li><label><input type="checkbox" data-chk="c3" /><span>Complete the one-time Google Business Profile verification code when prompted.</span></label></li>
+          <li><label><input type="checkbox" data-chk="c4" /><span>Confirm your preferred public location display (Manhattan &amp; Flint Hills service area, or a public street address).</span></label></li>
+          <li><label><input type="checkbox" data-chk="c5" /><span>Pick two or three local stops for your first Q1 donut drop-in visits.</span></label></li>
+          <li><label><input type="checkbox" data-chk="c6" /><span>Keep signed Section N releases on file before sharing any client story, photo, or name.</span></label></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 2 -->
+  <section class="block" id="posts">
+    <div class="sec-eyebrow">Section 2 &nbsp;|&nbsp; Eight Ready-to-Post January Facebook Posts</div>
+    <h2 class="sec-title">Tuesdays and Fridays Across All Stages of Life</h2>
+    <p class="sec-lead">Two posts per week built around Transition, scoped strictly to non-KDHE categories (concierge, organizing, downsizing, and transition support). Click any graphic to zoom or download the 1080 x 1080 PNG.</p>
+    <div class="posts-grid" id="posts-grid"></div>
+  </section>
+
+  <!-- SECTION 3 -->
+  <section class="block" id="replies">
+    <div class="sec-eyebrow">Section 3 &nbsp;|&nbsp; Quick Reply &amp; Moderation Templates</div>
+    <h2 class="sec-title">Warm, Consistent Replies Without Starting From Scratch</h2>
+    <p class="sec-lead">Ready for Taylor's one-tap replies or AI-assisted draft moderation. Never publish medical claims or client details.</p>
+    <div class="tpl-grid" id="tpl-grid"></div>
+  </section>
+
+  <!-- SECTION 4 -->
+  <section class="block" id="donuts">
+    <div class="sec-eyebrow">Section 4 &nbsp;|&nbsp; Q1 Donut &amp; Info-Sharing Visit Kit</div>
+    <h2 class="sec-title">Print Assets, Natural Intro Guide, and Drop-In Log</h2>
+    <p class="sec-lead">Bring local donuts with the branded box sticker, leave behind the printed one-page flyer (<code>(785) 323-0104 | goldenrulehccs.com</code>), and keep the visit relaxed and neighborly.</p>
+
+    <div class="print-grid">
+      <div class="asset-preview-card">
+        <div class="post-meta"><span>Print Asset 1</span><span>8.5 x 11 in US Letter</span></div>
+        <h3>One-Page Print Leave-Behind Flyer</h3>
+        <img src="assets/leave-behind-preview.png" alt="Golden Rule Q1 Leave-Behind Preview" onclick="openLightbox('assets/leave-behind-preview.png', 'assets/Golden-Rule-Q1-Leave-Behind.pdf', 'Open Leave-Behind PDF')" />
+        <div class="post-actions">
+          <a class="btn navy" href="assets/Golden-Rule-Q1-Leave-Behind.pdf" target="_blank" rel="noopener">Open Print PDF</a>
+          <a class="btn" href="assets/Golden-Rule-Q1-Leave-Behind.pdf" download>Download PDF</a>
+        </div>
+      </div>
+
+      <div class="asset-preview-card">
+        <div class="post-meta"><span>Print Asset 2</span><span>4 x 3 in Sticker / Sleeve</span></div>
+        <h3>Donut Box Sticker / Card Sleeve</h3>
+        <img src="assets/Golden-Rule-Donut-Box-Sticker.png" alt="Golden Rule Donut Box Sticker Preview" onclick="openLightbox('assets/Golden-Rule-Donut-Box-Sticker.png', 'assets/Golden-Rule-Donut-Box-Sticker.pdf', 'Open Sticker PDF')" />
+        <div class="post-actions">
+          <a class="btn navy" href="assets/Golden-Rule-Donut-Box-Sticker.pdf" target="_blank" rel="noopener">Open Print PDF</a>
+          <a class="btn" href="assets/Golden-Rule-Donut-Box-Sticker.png" download>Download PNG</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="scripts-grid">
+      <div class="card">
+        <div class="sec-eyebrow">In-Person Drop-In</div>
+        <h3 style="color:var(--navy); margin-bottom:8px;">Natural 30-Second Intro (No Sales Pitch)</h3>
+        <p id="script-intro" style="font-size:14px; margin-bottom:14px;">"Hi, I am Taylor with Golden Rule here in Manhattan. I brought donuts for your team and wanted to drop off a quick one-pager on what we do. We help local families through big transitions like downsizing, organizing, moving, and everyday concierge support whenever life gets full. If you ever run across a client or family who just needs steady, practical hands, feel free to pass our number along."</p>
+        <button class="btn" onclick="copyText('script-intro', this)">Copy Intro Script</button>
+      </div>
+
+      <div class="card">
+        <div class="sec-eyebrow">Next-Day Touchpoint</div>
+        <h3 style="color:var(--navy); margin-bottom:8px;">Two-Line Follow-Up Note (Email or Text)</h3>
+        <p id="script-followup" style="font-size:14px; margin-bottom:14px;">"Hi [Name], it was great meeting you and your team yesterday. Thanks again for letting me drop off donuts and share what Golden Rule is doing around Manhattan, and please keep us in mind anytime a family needs practical help through a transition."</p>
+        <button class="btn" onclick="copyText('script-followup', this)">Copy Follow-Up Note</button>
+      </div>
+    </div>
+
+    <div class="card" style="padding: 16px;">
+      <h3 style="color:var(--navy); font-size:16px; margin-bottom:10px;">Q1 Phase 1 Manhattan Connector Categories</h3>
+      <table class="kit-table">
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Organization / Office</th>
+            <th>Person Met</th>
+            <th>Phase 1 Category</th>
+            <th>Follow-Up Sent?</th>
+            <th>Notes</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>TBD</td><td>Local Real Estate Office</td><td></td><td>Real Estate</td><td>Pending</td><td></td></tr>
+          <tr><td>TBD</td><td>Estate &amp; Downsizing Partner</td><td></td><td>Estate / Downsizing</td><td>Pending</td><td></td></tr>
+          <tr><td>TBD</td><td>Manhattan Church Care Team</td><td></td><td>Church Care</td><td>Pending</td><td></td></tr>
+          <tr><td>TBD</td><td>Disability &amp; Independent Living Network</td><td></td><td>Disability / Ind. Living</td><td>Pending</td><td></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="container foot-inner">
+    <img src="assets/GR-Balanced-Lockup-Dark.png" alt="Golden Rule Home Care and Concierge Services LLC" />
+    <div class="foot-meta">
+      <strong>Golden Rule Home Care &amp; Concierge Services LLC</strong>
+      Manhattan, KS &nbsp;|&nbsp; (785) 323-0104 &nbsp;|&nbsp; goldenrulehccs.com
+    </div>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" onclick="closeLightbox(event)">
+  <div class="lightbox-inner">
+    <img id="lb-img" src="" alt="Asset preview" />
+    <div class="lightbox-bar">
+      <a class="btn navy" id="lb-link" href="#" target="_blank" rel="noopener">Open Original</a>
+      <button class="btn" onclick="document.getElementById('lightbox').classList.remove('open')">Close</button>
+    </div>
+  </div>
+</div>
+
+<script>
+const POSTS = [
+  {
+    id: "p1", num: "Post 1", shortDate: "Tue., Jan. 5", fullDate: "Tuesday, Jan. 5, 2027",
+    topic: "Fresh look, same Golden Rule promise",
+    img: "assets/posts/post-01.png",
+    copy: "A new year often brings a fresh look, and ours is finally ready to share. Golden Rule Home Care & Concierge Services LLC has updated its look, keeping the same promise at the center: practical, neighborly help for Manhattan and Flint Hills households stepping into a new season. Whether you are sorting a home, settling into a smaller space, or trying to stay ahead of an overloaded week, we are right here in town. Visit goldenrulehccs.com or call (785) 323-0104 anytime you want to talk through what would help most."
+  },
+  {
+    id: "p2", num: "Post 2", shortDate: "Fri., Jan. 8", fullDate: "Friday, Jan. 8, 2027",
+    topic: "What Transition Support actually looks like",
+    img: "assets/posts/post-02.png",
+    copy: "Most people do not plan for how heavy a life transition feels until they are standing right in the middle of it. A move across town, a household changing shape, or the quiet work of adjusting after a loss can turn ordinary rooms into an overwhelming to-do list. Our transition support and concierge services are built for those seasons. We show up steadily, help sort what needs sorting, and take the weight off your shoulders one room and one errand at a time. Call (785) 323-0104 or visit goldenrulehccs.com to learn more."
+  },
+  {
+    id: "p3", num: "Post 3", shortDate: "Tue., Jan. 12", fullDate: "Tuesday, Jan. 12, 2027",
+    topic: "Downsizing into a smaller life without losing what matters",
+    img: "assets/posts/post-03.png",
+    copy: "Moving into a smaller space after years in one home is rarely about boxes and tape. Every shelf holds a story, and rushing through decades of belongings only makes the change harder. Whether you are newly widowed, helping a parent simplify, or ready for less house to keep up with, our downsizing and organizing help moves at your pace. We sort alongside you, protect what you want to keep, and handle the hauling, donating, and setup so your next chapter feels peaceful from day one. Reach us at (785) 323-0104 or goldenrulehccs.com."
+  },
+  {
+    id: "p4", num: "Post 4", shortDate: "Fri., Jan. 15", fullDate: "Friday, Jan. 15, 2027",
+    topic: "Concierge help for overloaded weeks",
+    img: "assets/posts/post-04.png",
+    copy: "Some weeks simply have more hours of errands than hours in the day. Between work, K-State schedules, Fort Riley moves, and family responsibilities, the everyday list can pile up fast. Our concierge services cover the practical legwork that buys back your evening: grocery runs, errands, home organizing, waiting on service technicians, and keeping household details moving smoothly. If you need an extra set of reliable hands in Manhattan, give us a call at (785) 323-0104 or visit goldenrulehccs.com."
+  },
+  {
+    id: "p5", num: "Post 5", shortDate: "Tue., Jan. 19", fullDate: "Tuesday, Jan. 19, 2027",
+    topic: "Organizing a home for a new season (practical tip)",
+    img: "assets/posts/post-05.png",
+    copy: "January tip for tackling a crowded room: skip the whole-house overhaul and pick one surface you see every morning. Clear the kitchen counter, the entryway bench, or one nightstand, then group what belongs there into three quick piles: keep here, move elsewhere, or donate. Small, visible calm builds momentum faster than a weekend marathon. When you are ready for a partner to help tackle the bigger rooms, closets, or storage spaces, Golden Rule is here in Manhattan. Call (785) 323-0104 or visit goldenrulehccs.com."
+  },
+  {
+    id: "p6", num: "Post 6", shortDate: "Fri., Jan. 22", fullDate: "Friday, Jan. 22, 2027",
+    topic: "Supporting all ages, abilities, and non-medical challenges",
+    img: "assets/posts/post-06.png",
+    copy: "Need does not follow a single age bracket. Households across Manhattan lean on practical help for all kinds of reasons: a new baby, a demanding work season, living with a disability, or everyday challenges that have nothing to do with a medical chart. Golden Rule's concierge, organizing, and transition services are built for real people in every stage of life. Tell us what would make your home run smoother, and we will build a simple plan around your routine. Call (785) 323-0104 or visit goldenrulehccs.com."
+  },
+  {
+    id: "p7", num: "Post 7", shortDate: "Tue., Jan. 26", fullDate: "Tuesday, Jan. 26, 2027",
+    topic: "Local Manhattan roots and a real person on the phone",
+    img: "assets/posts/post-07.png",
+    copy: "When you invite someone into your home to organize a closet, run errands, or help through a major move, trust matters more than anything else. Golden Rule is locally owned right here in Manhattan, KS. When you call (785) 323-0104, you reach a neighbor who knows the community, follows through on what is promised, and communicates clearly with you and your family. Whether you live in town or are coordinating help for someone you love from out of state, we are glad to talk through how we can help at goldenrulehccs.com."
+  },
+  {
+    id: "p8", num: "Post 8", shortDate: "Fri., Jan. 29", fullDate: "Friday, Jan. 29, 2027",
+    topic: "Simple overview of current services and how to reach out",
+    img: "assets/posts/post-08.png",
+    copy: "Curious what Golden Rule can take off your plate right now? Here is where we help Manhattan and Flint Hills households every week: home organizing, downsizing and move preparation, life-transition support, and everyday concierge errands. No complicated packages and no pressure. If a changing season has your to-do list outgrowing your week, reach out for a quick conversation at (785) 323-0104 or goldenrulehccs.com."
+  }
+];
+
+const TEMPLATES = [
+  {
+    id: "t1", title: "1. General Inquiry (Comment or DM)", boundary: false,
+    text: "Thanks so much for reaching out! We would love to hear what is on your plate and see how we can help. Feel free to call or text us at (785) 323-0104, or send a note through goldenrulehccs.com, and we will follow up right away."
+  },
+  {
+    id: "t2", title: "2. Concierge, Organizing, or Downsizing Question", boundary: false,
+    text: "We handle home organizing, downsizing, transition support, and everyday concierge errands right here in Manhattan and the Flint Hills. Every household is different, so we start with a quick phone call to match what you need. Reach us anytime at (785) 323-0104 or goldenrulehccs.com."
+  },
+  {
+    id: "t3", title: "3. Supportive Home Care / Medical Inquiry (While KDHE License Is Pending)", boundary: true,
+    text: "Thank you for asking! Right now we are actively serving Manhattan households with concierge services, organizing, downsizing, and transition support while our Kansas supportive care license is in progress. Please call us at (785) 323-0104 if you would like to stay in touch for when those services open, or if we can help with concierge or organizing support in the meantime."
+  },
+  {
+    id: "t4", title: "4. Warm Community Comment", boundary: false,
+    text: "Thank you for the kind words! We are grateful to serve our neighbors here in Manhattan."
+  },
+  {
+    id: "t5", title: "5. Positive Review Reply (Facebook or Google)", boundary: false,
+    text: "Thank you for trusting Golden Rule with your home and sharing this. It means a lot to our team here in Manhattan, and we are always glad to help whenever a new season brings a full plate."
+  }
+];
+
+const savedState = JSON.parse(localStorage.getItem("gr_jan2027_state") || "{}");
+
+// Render Approval Table
+const tbody = document.getElementById("approval-rows");
+POSTS.forEach(p => {
+  const tr = document.createElement("tr");
+  const cur = savedState[p.id] || "";
+  tr.innerHTML = `
+    <td><strong>${p.num}</strong></td>
+    <td style="white-space:nowrap">${p.shortDate}</td>
+    <td><a href="#card-${p.id}">${p.topic}</a></td>
+    <td>
+      <div class="status-group">
+        ${["Approve","Tweak","Hold"].map(v => `<button class="status-btn ${cur===v?'active':''}" data-id="${p.id}" data-val="${v}">${v}</button>`).join("")}
+      </div>
+    </td>`;
+  tbody.appendChild(tr);
+});
+
+tbody.addEventListener("click", e => {
+  const btn = e.target.closest(".status-btn");
+  if (!btn) return;
+  const id = btn.dataset.id, val = btn.dataset.val;
+  savedState[id] = savedState[id] === val ? "" : val;
+  localStorage.setItem("gr_jan2027_state", JSON.stringify(savedState));
+  btn.parentElement.querySelectorAll(".status-btn").forEach(b => b.classList.toggle("active", b.dataset.val === savedState[id]));
+});
+
+// Checklist persistence
+document.querySelectorAll("input[data-chk]").forEach(el => {
+  const k = el.dataset.chk;
+  el.checked = !!savedState[k];
+  el.addEventListener("change", () => {
+    savedState[k] = el.checked;
+    localStorage.setItem("gr_jan2027_state", JSON.stringify(savedState));
+  });
+});
+
+// Render 8 Posts
+const pGrid = document.getElementById("posts-grid");
+POSTS.forEach(p => {
+  const card = document.createElement("article");
+  card.className = "post-card";
+  card.id = "card-" + p.id;
+  card.innerHTML = `
+    <div class="post-img-wrap" onclick="openLightbox('${p.img}', '${p.img}', 'Download 1080x1080 PNG')">
+      <img src="${p.img}" alt="${p.num}: ${p.topic}" loading="lazy" />
+      <span class="zoom-hint">Click to Zoom</span>
+    </div>
+    <div class="post-content">
+      <div class="post-meta"><span>${p.num}</span><span>${p.fullDate}</span></div>
+      <h3>${p.topic}</h3>
+      <p class="post-copy" id="copy-${p.id}">${p.copy}</p>
+      <div class="post-actions">
+        <button class="btn navy" onclick="copyText('copy-${p.id}', this)">Copy Caption</button>
+        <a class="btn" href="${p.img}" download>Download PNG</a>
+      </div>
+    </div>`;
+  pGrid.appendChild(card);
+});
+
+// Render Reply Templates
+const tGrid = document.getElementById("tpl-grid");
+TEMPLATES.forEach(t => {
+  const el = document.createElement("div");
+  el.className = "tpl-card" + (t.boundary ? " boundary" : "");
+  el.innerHTML = `
+    <div>
+      <h3>${t.title}</h3>
+      <p id="tpl-${t.id}">"${t.text}"</p>
+    </div>
+    <div><button class="btn" onclick="copyText('tpl-${t.id}', this)">Copy Reply</button></div>`;
+  tGrid.appendChild(el);
+});
+
+function copyText(id, btn) {
+  const txt = document.getElementById(id).innerText.replace(/^"|"$/g, "");
+  navigator.clipboard.writeText(txt).then(() => {
+    const old = btn.innerText;
+    btn.innerText = "Copied";
+    setTimeout(() => { btn.innerText = old; }, 1400);
+  });
+}
+
+function openLightbox(imgSrc, linkHref, linkLabel) {
+  document.getElementById("lb-img").src = imgSrc;
+  const link = document.getElementById("lb-link");
+  link.href = linkHref;
+  link.innerText = linkLabel;
+  document.getElementById("lightbox").classList.add("open");
+}
+
+function closeLightbox(e) {
+  if (e.target.id === "lightbox") document.getElementById("lightbox").classList.remove("open");
+}
+</script>
+</body>
+</html>
